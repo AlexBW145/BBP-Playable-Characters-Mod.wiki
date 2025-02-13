@@ -19,21 +19,17 @@ private void Awake()
 }
 ```
 
-Now you can actually create your playable character in your pre-load `void` or `IEnumerator`, it's quite the process, but not that organized due to this API not having a builder for the playable character creation. Currently it would look like this:
+Now you can actually create your playable character in your pre-load `void` or `IEnumerator`, it's quite the process. Currently it would look like this:
 ```c#
 IEnumerator PreLoad()
 {
     yield return 1;            
     yield return "Insert some process here...";
-    PlayableCharsPlugin.characters.AddRange([new PlayableCharacter(Info, "The New One",
-    "Desc_NewOne",
-    PlayableCharsPlugin.assetMan.Get<Sprite>("Portrait/Placeholder"), PlayableFlags.None)
-    {
-        slots = 3,
-        walkSpeed = 19f,
-        runSpeed = 26f,
-        staminaMax = 110f,
-    }]);
+    new PlayableCharacterBuilder<PlayableCharacterComponent>(Info)
+    .SetNameAndDesc("The New One", "Desc_NewOne")
+    .SetPortrait(PlayableCharsPlugin.assetMan.Get<Sprite>("Portrait/Placeholder"))
+    .SetStats(s: 3, w: 19f, r: 26f, sm: 110f)
+    .Build();
 }
 ```
 
