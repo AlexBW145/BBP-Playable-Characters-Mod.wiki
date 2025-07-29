@@ -59,6 +59,9 @@
 * ### componentType
 * * Class - Type
 * * Description - The class that the playable character uses for their own gimmicks. (Type must only be PlayableCharacterComponent or a subclass of it)
+* ### OnInitAction
+* * Class - Action<PlayerManager, bool>
+* * Description - Gets called during the PlayerManager's initialization, useful for Arcade Mode changes.
 
 # BBP_Playables.Core.PlayableFlags
 * Description - Flags used for BBP_Playables.Core.PlayableCharacter
