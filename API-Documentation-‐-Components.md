@@ -16,3 +16,26 @@
 * ### SpoopBegin
 * * Parameters - BaseGameManager
 * * Description - Gets called after spoop mode has begun
+
+# BBP_Playables.Core.PlrPlayableCharacterVars
+* Description - Variables used for multiple players
+## Static Variables
+* ### PlayerPlayables
+* * Class - BBP_Playables.Core.PlrPlayableCharacterVars[]
+* * Description - All players with that component including the local player
+
+## Static Functions
+* ### GetPlayable
+* * Parameters - Int
+* * Returns - BBP_Playables.Core.PlrPlayableCharacterVars
+* * Description - Grabs the variables from the chosen player
+* ### GetLocalPlayable
+* * Returns - BBP_Playables.Core.PlrPlayableCharacterVars
+* * Description - Grabs the variables from the local player
+## Instance Functions
+* ### GetCurrentPlayable
+* * Returns - BBP_Playables.Core.PlayableCharacter
+* * Description - Grabs the current playable character from that player
+* ### GetPlayer
+* * Returns - PlayerManager
+* * Description - Grabs the current manager from that player
