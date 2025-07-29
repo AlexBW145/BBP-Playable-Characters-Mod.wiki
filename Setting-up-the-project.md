@@ -9,9 +9,9 @@ Unfortunately, I can't seem to put them here, but you can search one up with you
 # Assemblies
 After booting up your new project, you can go to your **solution explorer** tab and find your designated project file until **Dependencies** is shown on the project's root from the .sln root.
 After locating Dependencies, right click on it and click **Add Project Reference**. Head to **Browse** on the Reference Manager and click the **Browse...** button and then locate the following .dlls:
-* MTM101BaldAPI.dll (If missing)
-* Assembly-CSharp (Located from \Baldi's Basics Plus\BALDI_Data\Managed)
-* BBPPlayables_Core.dll (Required)
+* `MTM101BaldAPI.dll` (If missing)
+* `Assembly-CSharp.dll` (Located in `\Baldi's Basics Plus\BALDI_Data\Managed`)
+* `BBPPlayables_Core.dll` (Required)
 
 If your addon loads in before the core mod itself, place `[BepInDependency("alexbw145.baldiplus.playablecharacters", BepInDependency.DependencyFlags.HardDependency)]` to below where you defined the `BepInPlugin`.
 
