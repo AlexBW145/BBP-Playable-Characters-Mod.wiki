@@ -35,4 +35,4 @@ IEnumerator PreLoad()
 
 If you managed to view your playable character in the character select screen, then congratulations!
 # The Not Basics
-If you want your playable character to have their own custom item or mechanic, it's possible, but this section is WIP right now.
+If you want your playable character to have their own custom item or gimmick, it's possible! But this section is currently work in progress!
