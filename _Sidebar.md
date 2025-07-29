@@ -10,3 +10,5 @@
 * * [PlayableFlags](https://github.com/AlexBW145/BBP-Playable-Characters-Mod/wiki/API-Documentation-%E2%80%90-Core#bbp_playablescoreplayableflags)
 * * Components
 * * * [PlayableCharacterComponent](https://github.com/AlexBW145/BBP-Playable-Characters-Mod/wiki/API-Documentation-%E2%80%90-Components#bbp_playablescoreplayablecharactercomponent)
+* * * [PlrPlayableCharacterVars](https://github.com/AlexBW145/BBP-Playable-Characters-Mod/wiki/API-Documentation-%E2%80%90-Components#bbp_playablescoreplrplayablecharactervars)
+* * * [TinkerneerObject](https://github.com/AlexBW145/BBP-Playable-Characters-Mod/wiki/API-Documentation-%E2%80%90-Components#bbp_playablescoretinkerneerobject)
