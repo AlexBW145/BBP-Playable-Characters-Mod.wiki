@@ -33,3 +33,38 @@
 * * Parameters - PlayerManager
 * * Returns - BBP_Playables.Core.PlrPlayableCharacterVars
 * * Description - Quickly grabs the player's variable component
+
+# BBP_Playables.Core.PlayableCharacter
+* Description - The playable character container (All must be set via BBP_Playables.Core.PlayableCharacterBuilder<BBP_Playables.Core.PlayableCharacterComponent>)
+## Instance Variables
+* ### name
+* * Class - String
+* * Overwrites - Object.name
+* * Description - The localized name for the playable character
+* ### description
+* * Class - String
+* * Description - The localized description of the playable character
+* ### flags
+* * Class - BBP_Playables.Core.PlayableFlags
+* * Description - The flags set for the playable character
+* ### unlocked
+* * Class - Boolean
+* * Description - If true, the playable character will be available in the hide and seek menu. (They'll also be available in Random's roulette)
+* ### startingItems
+* * Class - ItemObject[]
+* * Description - The starting items that the playable character contains
+* ### prefab
+* * Class - PlayerManager
+* * Description - The prefab that the playable character is using before being created by CoreGameManager
+* ### componentType
+* * Class - Type
+* * Description - The class that the playable character uses for their own gimmicks. (Type must only be PlayableCharacterComponent or a subclass of it)
+
+# BBP_Playables.Core.PlayableFlags
+* Description - Flags used for BBP_Playables.Core.PlayableCharacter
+* * UnlockedFromStart
+* * * Description - This playable character is unlocked upon installing them (Excluding CYLN_LOON)
+* * ContainsStartingItem
+* * * Description - This playable character contains a starting item
+* * Abilitiless
+* * * Description - This playable character does not contain one or more abilities
