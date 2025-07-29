@@ -6,3 +6,7 @@
 * Core
 * * [PlayableCharsPlugin](https://github.com/AlexBW145/BBP-Playable-Characters-Mod/wiki/API-Documentation-%E2%80%90-Core#bbp_playablescoreplayablecharsplugin)
 * * [ConstructionStuff](https://github.com/AlexBW145/BBP-Playable-Characters-Mod/wiki/API-Documentation-%E2%80%90-Core#bbp_playablescoreconstructionstuff)
+* * [PlayableCharacter](https://github.com/AlexBW145/BBP-Playable-Characters-Mod/wiki/API-Documentation-%E2%80%90-Core#bbp_playablescoreplayablecharacter)
+* * [PlayableFlags](https://github.com/AlexBW145/BBP-Playable-Characters-Mod/wiki/API-Documentation-%E2%80%90-Core#bbp_playablescoreplayableflags)
+* * Components
+* * * [PlayableCharacterComponent](https://github.com/AlexBW145/BBP-Playable-Characters-Mod/wiki/API-Documentation-%E2%80%90-Components#bbp_playablescoreplayablecharactercomponent)
