@@ -32,6 +32,7 @@
 * ### GetLocalPlayable
 * * Returns - BBP_Playables.Core.PlrPlayableCharacterVars
 * * Description - Grabs the variables from the local player
+
 ## Instance Functions
 * ### GetCurrentPlayable
 * * Returns - BBP_Playables.Core.PlayableCharacter
@@ -56,7 +57,7 @@
 * * Class - RoomCategory
 * * Description - Forces the invention to be only creatable into that room, leave it as RoomCategory.Null to be creatable anywhere
 
-# Instance Functions
+## Instance Functions
 * ### Create
 * * Parameters - ItemManager
 * * Description - Invoked after the invention has been created, use it for its initialization.
