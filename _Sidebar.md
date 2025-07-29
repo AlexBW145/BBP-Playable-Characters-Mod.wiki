@@ -4,4 +4,4 @@
 1. [Creating your own Playable Character](https://github.com/AlexBW145/BBP-Playable-Characters-Mod/wiki/Creating-your-own-Playable-Character)
 # API Documentation
 * Core
-* * [PlayableCharsPlugin](https://github.com/AlexBW145/BBP-Playable-Characters-Mod/wiki/API-Documentation-%E2%80%90-BBP_Playables.Core#bbp_playablescoreplayablecharsplugin)
+* * [PlayableCharsPlugin](https://github.com/AlexBW145/BBP-Playable-Characters-Mod/wiki/API-Documentation-%E2%80%90-Core#bbp_playablescoreplayablecharsplugin)
